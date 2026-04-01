@@ -43,23 +43,26 @@ export const BlogPost = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
+            className="flex flex-col gap-6"
           >
             <Link 
               to="/blog" 
-              className="inline-flex items-center gap-2 text-white/80 hover:text-white font-label text-xs uppercase tracking-widest mb-8 transition-colors"
+              className="inline-flex items-center gap-2 text-white/80 hover:text-white font-label text-xs uppercase tracking-widest transition-colors"
             >
               <ArrowLeft className="w-4 h-4" /> Back to Journal
             </Link>
             
-            <span className="bg-primary text-on-primary px-4 py-1 rounded-full text-[10px] font-label font-bold uppercase tracking-widest mb-6 inline-block">
-              {post.category}
-            </span>
+            <div>
+              <span className="bg-primary text-on-primary px-4 py-1 rounded-full text-[10px] font-label font-bold uppercase tracking-widest inline-block">
+                {post.category}
+              </span>
+            </div>
             
             <h1 className="text-5xl md:text-7xl font-headline text-white leading-tight mb-8 italic">
               {post.title}
             </h1>
 
-            <div className="flex flex-wrap items-center gap-8 text-white/70 font-label text-[10px] uppercase tracking-widest">
+            <div className="flex flex-wrap items-center gap-8 text-black font-label text-[10px] uppercase tracking-widest">
               <span className="flex items-center gap-2">
                 <Calendar className="w-4 h-4 text-primary" />
                 {post.date}

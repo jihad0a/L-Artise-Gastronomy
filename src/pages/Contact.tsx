@@ -90,7 +90,6 @@ export const Contact = () => {
                     <option>General Inquiry</option>
                     <option>Private Event</option>
                     <option>Press & Media</option>
-                    <option>Careers</option>
                   </select>
                 </div>
                 <div className="space-y-2">

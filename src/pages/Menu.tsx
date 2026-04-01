@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { MENU_ITEMS } from '../constants';
-import { Utensils, Coffee, Wine } from 'lucide-react';
+import { Utensils, Coffee, Wine, ArrowRight } from 'lucide-react';
 import { cn } from '../lib/utils';
 
 export const Menu = () => {
@@ -78,25 +78,40 @@ export const Menu = () => {
                         key={item.id}
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
+                        whileHover={{ y: -12, scale: 1.02 }}
                         viewport={{ once: true }}
-                        transition={{ delay: i * 0.1 }}
-                        className={`bg-surface-container-lowest p-8 rounded-2xl shadow-sm border border-outline-variant/10 group ${i === 2 ? 'md:mt-24' : i === 1 ? 'md:mt-12' : ''}`}
+                        transition={{ 
+                          delay: i * 0.1,
+                          type: "spring",
+                          stiffness: 300,
+                          damping: 20
+                        }}
+                        className={cn(
+                          "bg-white/60 backdrop-blur-sm p-8 rounded-[2.5rem] shadow-xl shadow-emerald-900/5 border border-white/40 group hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500",
+                          i === 2 ? 'md:mt-24' : i === 1 ? 'md:mt-12' : ''
+                        )}
                       >
                         {item.image && (
-                          <div className="aspect-square rounded-xl overflow-hidden mb-8">
+                          <div className="aspect-square rounded-[2rem] overflow-hidden mb-8 relative">
                             <img 
-                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" 
+                              className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 ease-out" 
                               src={item.image}
                               referrerPolicy="no-referrer"
                             />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                           </div>
                         )}
                         <div className="flex justify-between items-baseline mb-4">
-                          <h3 className="text-2xl font-headline text-on-surface">{item.name}</h3>
-                          <span className="text-primary font-label font-bold text-lg">{item.price}</span>
+                          <h3 className="text-2xl font-headline text-on-surface group-hover:text-primary transition-colors duration-300 italic">{item.name}</h3>
+                          <span className="text-primary font-label font-bold text-lg">£{item.price}</span>
                         </div>
-                        <p className="text-secondary font-light text-sm leading-relaxed mb-6">{item.description}</p>
-                        <Utensils className="w-5 h-5 text-primary" />
+                        <p className="text-secondary font-light text-sm leading-relaxed mb-8 line-clamp-3">{item.description}</p>
+                        <div className="flex items-center justify-between">
+                          <Utensils className="w-5 h-5 text-primary/40 group-hover:text-primary transition-colors duration-300" />
+                          <div className="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                            <ArrowRight className="w-5 h-5" />
+                          </div>
+                        </div>
                       </motion.div>
                     ))}
                   </div>
@@ -125,7 +140,7 @@ export const Menu = () => {
                         <div key={item.id} className="group">
                           <div className="flex justify-between items-baseline mb-2">
                             <h3 className="text-2xl font-headline font-bold text-on-surface">{item.name}</h3>
-                            <span className="text-primary font-label font-bold">{item.price}</span>
+                            <span className="text-primary font-label font-bold">£{item.price}</span>
                           </div>
                           <p className="text-secondary font-light">{item.description}</p>
                         </div>
@@ -150,7 +165,7 @@ export const Menu = () => {
                         <h4 className="text-lg font-headline font-bold text-on-surface">{item.name}</h4>
                         <p className="text-secondary text-sm font-light">{item.description}</p>
                       </div>
-                      <span className="text-primary font-label font-semibold">{item.price}</span>
+                      <span className="text-primary font-label font-semibold">£{item.price}</span>
                     </div>
                   ))}
                 </div>
@@ -179,7 +194,7 @@ export const Menu = () => {
                     )}
                     <div className="flex justify-between items-baseline mb-3">
                       <h3 className="text-xl font-headline font-bold text-on-surface group-hover:text-primary transition-colors">{item.name}</h3>
-                      <span className="text-primary-fixed-dim font-label font-bold text-sm tracking-tighter">{item.price}</span>
+                      <span className="text-primary-fixed-dim font-label font-bold text-sm tracking-tighter">£{item.price}</span>
                     </div>
                     <p className="text-secondary text-sm font-light leading-relaxed">{item.description}</p>
                   </div>

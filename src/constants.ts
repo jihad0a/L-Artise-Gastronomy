@@ -26,7 +26,7 @@ export const BLOG_POSTS: BlogPost[] = [
     `,
     date: 'March 15, 2026',
     author: 'Chef Julian Vane',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBApeI9NeQKjmdiOQuyGULKP8efzasffTZbbKWy63dvik37mop7OFgWghAR1-TOVBs5KPS6aL0K9FwR50PYi7r_G6wM45i7VaeUqxluGMVaDjZkw8egFINSr5TNGki1R_wnRq66GqXYRUEP-Pp166_tXoXfwUQySHKp4mRpx_qt4tOzgiZiQ0fv0ibslVb9TroCympD7KHU-iFXA0JRkbl2ndou_GaKYDfTvaw8iw-as2eNXGlX38akwv76PplebsKjlUDMDgr6Bg',
+    image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1000',
     category: 'Culinary'
   },
   {
@@ -45,7 +45,7 @@ export const BLOG_POSTS: BlogPost[] = [
     `,
     date: 'March 10, 2026',
     author: 'Sommelier Elena Rossi',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBMFBgINYlj8bmQU_XuUvDZV_IzRI52ISBv_hpVXgDKqIX1MWnCljbyFn3EObJ5djKAT5GFyZxyxUO-014OcEHF02uiX_Wlw36Qyonux5jy0LcH3KJ4Mla3ddB5hgddIriDZgIamhspeCTiQj6eeuA6lPoVoniWiAHJMt9pUyiksjbkhIDiXYu2sQQm2kJtBHwiNXiU6bLpRJbCONmX4IdALIhfhieqWrphFqZsNBrKMfijFfXUhN1AMaZIHwbUCMQCkGcnS2QXsQ',
+    image: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=1000',
     category: 'Wine'
   },
   {
@@ -64,7 +64,7 @@ export const BLOG_POSTS: BlogPost[] = [
     `,
     date: 'March 05, 2026',
     author: 'Marcus Thorne',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuALZkxQyBstKR_mLoHObQV_Nzbsu9iwm-PNkZvrJTHr3icdmFC7ZVjzJ6naHrBndLR296SnLaiPQdidCbTFhvIRT-MLcMO3CeLi5Sp75jKaUhxd4je_9ZYg3ltKCqAw4irYhYoy9cmR1slY1-wFAcDwNlRbi4mTAKIHQNG7dcCQMD4sH4v0Nyd39x4TUhuUZBDbA25vIGMakxShL0Hu1WaCCQdH9Q7oAV6i_yIQukiMy9ZRcfkbbCNePuAlr8XbpC1rfZmqSxnDlA',
+    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1000',
     category: 'Design'
   }
 ];
@@ -81,35 +81,35 @@ export interface MenuItem {
 export const MENU_ITEMS: MenuItem[] = [
   {
     id: '1',
-    name: 'Sea Garden Crudo',
-    price: '28.',
-    description: 'Wild-caught scallops, yuzu pearls, and house-infused chili oil.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBApeI9NeQKjmdiOQuyGULKP8efzasffTZbbKWy63dvik37mop7OFgWghAR1-TOVBs5KPS6aL0K9FwR50PYi7r_G6wM45i7VaeUqxluGMVaDjZkw8egFINSr5TNGki1R_wnRq66GqXYRUEP-Pp166_tXoXfwUQySHKp4mRpx_qt4tOzgiZiQ0fv0ibslVb9TroCympD7KHU-iFXA0JRkbl2ndou_GaKYDfTvaw8iw-as2eNXGlX38akwv76PplebsKjlUDMDgr6Bg',
-    category: 'appetizer'
+    name: 'Signature Truffle Burger',
+    price: '32.',
+    description: 'Dry-aged wagyu beef, black truffle aioli, aged gruyère, and caramelized onions on a toasted brioche bun.',
+    image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=1000',
+    category: 'main'
   },
   {
     id: '2',
-    name: 'A5 Wagyu Reserve',
-    price: '115.',
-    description: 'Malt-glazed ribeye, truffle-infused parsnip purée, and smoked carrots.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAdnp-qm5UKCSr7fOlX0q05dXbz4BuO_isu7vPb0hMvFJn1wFC6kyQxbKT1FuIASqm7Apf5LDhEkuDnUIqCQnu6TjTDoVdLWDj2LhuJXXf5CgjHp1U6Hf7yf-aqsjyuY3raecgyHaVXf5XEs2WCOG9aJus6bICZBG-SCpUke_mj59Oaz16nfB9qb2hFVICUhxE2TXucW3QNBveVK7W1kHL9qKG5VLi5rDM-cfYX68w1JXdrasKEHMJmeaLAD8TPtGIaccYvKqngwg',
+    name: 'The Artisan Burger',
+    price: '28.',
+    description: 'Grass-fed beef, heritage bacon, sharp cheddar, heirloom tomato, and house-made pickles.',
+    image: 'https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&q=80&w=1000',
     category: 'main'
   },
   {
     id: '3',
-    name: 'Saffron Sea Bass',
-    price: '64.',
-    description: 'Line-caught bass, carnaroli saffron rice, and champagne velouté.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCIch5UpAvM78RGYYfwGz6_X6RzrSQ5rOOFHyxrtY9CioOUAzXI3lUUTcICmtXXFDz4mh8Rgx3mn27gf5le4M8CWe4DtGJLu3pQ4y0g_X73jhINj4Bp_Qd2Kvhhn10PqhqxrYfsNzkiIz2ZxZeQEu0irwpiIjHgn0ztBn-1PO8p5gouetH9bcKl3zFCtFSS1YvCAs7Mwwp95CGwsU4iTXw2qu8GBti7V-iSaaaa3CF5egcqeSE0t7GsgAtfbvHIvDZAVyVhoi7D0Q',
+    name: 'Smoked Bourbon Burger',
+    price: '30.',
+    description: 'Bourbon-glazed patty, smoked provolone, crispy shallots, and roasted garlic confit.',
+    image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&q=80&w=1000',
     category: 'main'
   },
   {
     id: '4',
-    name: 'Gilded Cacao Dome',
-    price: '22.',
-    description: '70% dark chocolate shell, salted caramel heart, and gold leaf.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCW2BlKPpZXP3tr_YN-4ztyLeGxf9IseOznsaHM3J2I9QobOajzKmrR7-cS5I1X4bc8k3hDhPVkjrM54fDNO1hLYugG0qEORiLHVAe4BgbWncEU-xkaFgsTnmEYVQQcygKh0P3lRTBBlcKwsVegZWKSt874nZ4vqvKYdNTf7u-LggU-PK7ST4ByiYqmc4491CC2LFQdjsQvensT1TikAIzQBQqeCLBPEP_DPwed9fd9w07DSykrgkxxMK6HeiNHXMGgv-42Z3BYrQ',
-    category: 'dessert'
+    name: 'Wagyu Gold Burger',
+    price: '45.',
+    description: 'Premium A5 wagyu, edible gold leaf, foie gras mousse, and balsamic reduction.',
+    image: 'https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&q=80&w=1000',
+    category: 'main'
   },
   {
     id: '5',
@@ -130,7 +130,7 @@ export const MENU_ITEMS: MenuItem[] = [
     name: 'Signature Filet',
     price: '65.',
     description: '45-day dry-aged beef, marrow butter, red wine reduction, and smoked potato pavé.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAavgWVq1ye3o_lW2MIL19WelilG0-phleXld39_mMCCOmLvTvQc2AgzhuyUObeA-n6wOKl6B_cjCdXiTsSLJFakyap3XR2SZM6BSu9ATkfX_mEdllrF5OJAoROQ9fvN-fbhhU_q8tSnfaFxecxwJnc4ugFmzf0VmCOpjWdf-SrR7lBrBTOY7c1wDlttmwsyd474w--BYTZQdnwdRgQeNFGsuYLfYnTu-cOW01kz-2llI4oAveA2GstCJ021C08zVG38AN_h9AQDg',
+    image: 'https://images.unsplash.com/photo-1546241072-48010ad28c2c?auto=format&fit=crop&q=80&w=1000',
     category: 'main'
   },
   {
@@ -138,7 +138,7 @@ export const MENU_ITEMS: MenuItem[] = [
     name: 'Glazed Sea Bass',
     price: '58.',
     description: 'Wild-caught bass, lemongrass dashi, fermented radish, and sea beans.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDY0oMqXW1GFtVPdEI4OvXfyTcy8Pj_HDySm9O3EOHpZ2a1VuLCjFPhllvKgFuECifbT0E8XrlSeFpycEI2T7SKuUGnsX8BwhGF2aEKIse0tQrtFnxhAi3WamNaW2GBkCeQ3BTnFATajGqHUmVAy62v7GPhHboI2czXAXBy4BG4rjwt8RjEOfD8wjeiqCMQSqhtrnjwa535H6ONm45cud5-inYcJGGvxn39UZdRv5wwQNndC-I3uSPHA5A3IIATTdy9-xgQE-wt9w',
+    image: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80&w=1000',
     category: 'main'
   },
   {
@@ -146,7 +146,7 @@ export const MENU_ITEMS: MenuItem[] = [
     name: 'Wild Boar Pappardelle',
     price: '46.',
     description: 'Hand-cut pasta, 12-hour braised ragu, pecorino toscano, and juniper berries.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBTw8Gq2v7srzs43D7YRu-9lv-16D9vCSVu4cjQdjyMLH2eAC2VQyyNAR1v5-cCDvsBuTFCb_ynLrOFAV9vNhhR8IDLNL6D8LWeKtfP-XSVYC6I81XRQ9BH-No6yCB_S9jo_HkwnG0CY4-k7oXa4tyzYhJ61OdtucrpRcZ8vZVNFYVtgR-I8OuzTcp_cukBNwz3NmcpVWJhpc9Zk1DDMr1RQ45xHFbcuSw_w_4ImsimankXEMUhXIalJxWjakOKBN9ZoMi70KZWhg',
+    image: 'https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&q=80&w=1000',
     category: 'main'
   },
   {
@@ -196,7 +196,7 @@ export const MENU_ITEMS: MenuItem[] = [
     name: 'Valrhona Tart',
     price: '22.',
     description: '70% dark chocolate, gold leaf, sea salt caramel, and hazelnut praline.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDH6nm7HWckQOjFhkfCCCytHsAwbvJbOggqHYtmNWKbD8EI-mQY8igw_SlBShvyR54kfsT_9wVgrG-soqbvx0US85NHyiQ_hIwemj-e78z_-91ZOrYs8_GPa_TGCJMTuLFpqkXiJaiV6HiOXLt3Qz8D93ow6UDEyPdK2lWuRpBJHGpQIgtEoRZDdMbst6yUo3QNg2skf1HnbjQ_0FxjeHmBWCjmwSMuS8q8j8bUyHt4Jba_ORqo6N5cYxWS85hzD9363tykpD2u6A',
+    image: 'https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&q=80&w=1000',
     category: 'dessert'
   },
   {

@@ -129,39 +129,54 @@ export const Reservations = () => {
       <section className="bg-surface py-24 px-8">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
-            <div className="md:col-span-8 relative rounded-xl overflow-hidden group h-[400px]">
+            <motion.div 
+              whileHover={{ y: -8 }}
+              className="md:col-span-8 relative rounded-[2.5rem] overflow-hidden group h-[450px] shadow-2xl shadow-emerald-900/10 border border-white/20"
+            >
               <img 
                 alt="Wine Pouring" 
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" 
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 ease-out" 
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMFBgINYlj8bmQU_XuUvDZV_IzRI52ISBv_hpVXgDKqIX1MWnCljbyFn3EObJ5djKAT5GFyZxyxUO-014OcEHF02uiX_Wlw36Qyonux5jy0LcH3KJ4Mla3ddB5hgddIriDZgIamhspeCTiQj6eeuA6lPoVoniWiAHJMt9pUyiksjbkhIDiXYu2sQQm2kJtBHwiNXiU6bLpRJbCONmX4IdALIhfhieqWrphFqZsNBrKMfijFfXUhN1AMaZIHwbUCMQCkGcnS2QXsQ"
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent flex flex-col justify-end p-10">
-                <h3 className="text-white font-headline text-3xl mb-2">Curated Cellar</h3>
-                <p className="text-surface-container-low text-sm font-body max-w-sm">Access our exclusive collection of rare vintages, curated by our Master Sommelier for each evening's menu.</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent flex flex-col justify-end p-12">
+                <span className="text-primary font-label text-[10px] uppercase tracking-[0.3em] mb-4 block">The Experience</span>
+                <h3 className="text-white font-headline text-4xl mb-4 italic">Curated Cellar</h3>
+                <p className="text-surface-container-low text-sm font-body max-w-sm leading-relaxed opacity-80">Access our exclusive collection of rare vintages, curated by our Master Sommelier for each evening's menu.</p>
               </div>
-            </div>
+            </motion.div>
             
-            <div className="md:col-span-4 bg-surface-container-high p-10 rounded-xl flex flex-col justify-between">
+            <motion.div 
+              whileHover={{ y: -8 }}
+              className="md:col-span-4 bg-white/60 backdrop-blur-md p-12 rounded-[2.5rem] flex flex-col justify-between shadow-xl shadow-emerald-900/5 border border-white/40 group hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500"
+            >
               <div>
-                <PartyPopper className="text-primary mb-6 w-8 h-8" />
-                <h3 className="font-headline text-2xl text-on-surface mb-4">Gala Evenings</h3>
-                <p className="text-on-surface-variant text-sm font-body leading-relaxed">
+                <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500">
+                  <PartyPopper className="text-primary w-7 h-7" />
+                </div>
+                <h3 className="font-headline text-3xl text-on-surface mb-6 italic">Gala Evenings</h3>
+                <p className="text-on-surface-variant text-sm font-body leading-relaxed opacity-80">
                   Join our newsletter for exclusive invitations to our monthly Chef's Table and vertical wine tasting events.
                 </p>
               </div>
-              <a href="#" className="inline-flex items-center text-primary font-label text-xs uppercase tracking-widest mt-8 group">
+              <a href="#" className="inline-flex items-center text-primary font-label text-[10px] uppercase tracking-[0.25em] mt-12 group/link font-bold">
                 Learn More 
-                <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="ml-3 w-4 h-4 group-hover/link:translate-x-2 transition-transform" />
               </a>
-            </div>
+            </motion.div>
 
-            <div className="md:col-span-4 bg-primary-container p-10 rounded-xl text-on-primary">
-              <h3 className="font-headline text-2xl mb-4">The Attire</h3>
+            <motion.div 
+              whileHover={{ y: -8 }}
+              className="md:col-span-4 bg-primary-container/80 backdrop-blur-md p-12 rounded-[2.5rem] text-on-primary-container shadow-xl shadow-primary/5 border border-white/20 group hover:shadow-2xl hover:shadow-primary/20 transition-all duration-500"
+            >
+              <div className="w-14 h-14 rounded-2xl bg-white/20 flex items-center justify-center mb-8">
+                <Info className="w-7 h-7" />
+              </div>
+              <h3 className="font-headline text-3xl mb-6 italic">The Attire</h3>
               <p className="text-sm font-body leading-relaxed opacity-90">
                 To maintain the sanctuary of our dining room, we request formal attire. Jacket preferred for gentlemen.
               </p>
-            </div>
+            </motion.div>
           </div>
         </div>
       </section>

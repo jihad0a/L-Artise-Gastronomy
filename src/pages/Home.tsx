@@ -55,6 +55,59 @@ export const Home = () => {
         </div>
       </section>
 
+      {/* Seasonal Highlights */}
+      <section className="py-32 bg-surface-container-low">
+        <div className="max-w-7xl mx-auto px-8">
+          <div className="text-center mb-20">
+            <span className="text-primary font-label font-bold tracking-[0.25em] uppercase text-sm mb-4 block">Curated Selection</span>
+            <h2 className="font-headline text-6xl text-on-surface italic text-balance">Seasonal Highlights</h2>
+            <div className="w-24 h-1 bg-primary mx-auto mt-6"></div>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {highlights.map((item) => (
+              <motion.div 
+                key={item.id}
+                whileHover={{ y: -12, scale: 1.02 }}
+                transition={{ type: "spring", stiffness: 300, damping: 20 }}
+                className="group relative bg-white/60 backdrop-blur-sm p-6 rounded-[2rem] shadow-xl shadow-emerald-900/5 border border-white/40 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500"
+              >
+                <div className="aspect-square rounded-3xl overflow-hidden mb-6 relative">
+                  <img 
+                    alt={item.name} 
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 ease-out" 
+                    src={item.image}
+                    referrerPolicy="no-referrer"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                </div>
+                <div className="flex justify-between items-baseline mb-3">
+                  <h3 className="font-headline text-xl text-on-surface group-hover:text-primary transition-colors duration-300 italic">{item.name}</h3>
+                  <span className="text-primary font-label font-bold text-lg">£{item.price}</span>
+                </div>
+                <p className="text-secondary font-light text-sm leading-relaxed mb-4 line-clamp-2">{item.description}</p>
+                <div className="pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+                  <span className="text-[10px] font-label uppercase tracking-widest text-primary/60">Signature Selection</span>
+                  <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                    <ArrowRight className="w-4 h-4" />
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+          
+          <div className="mt-20 text-center">
+            <Link 
+              to="/menu"
+              className="inline-flex items-center gap-3 text-primary font-label font-extrabold uppercase tracking-widest text-sm hover:gap-5 transition-all"
+            >
+              Explore the Full Tasting Experience
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* About Section */}
       <section className="py-32 bg-surface">
         <div className="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
@@ -68,7 +121,7 @@ export const Home = () => {
               <img 
                 alt="Chef in Action" 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC75fRF4owhcQNuh87qx6cytRFX4OhOU_iQQWgFQo1mkETWowlf-rarpE_-rtY5luFMJy8AH7_PBCmvEXeEUMxCcVVTY98uMfdPvlEwtNCF7j1R0ep7F-8hrarqEUaq3EBfqYzO2RQFS7Urcv-ojTOtakCBH050ARQSjtoaXtpopumoMFnbDlhhgByD_u4sVaXHlE_I-xDTGqo4yGx4adIWLSXRm02dCahMts__rJf7ylDQo54y1P6UU1PWgZyDwrKUgdVXGcPfAg"
+                src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&q=80&w=1000"
                 referrerPolicy="no-referrer"
               />
             </motion.div>
@@ -82,7 +135,7 @@ export const Home = () => {
               <img 
                 alt="Fresh Ingredients" 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPCSrKM1jXfOZrwfhXjAFaLplSxe91G1E5NFXxufuauwzQHkHc6kHa_2TfWMwdZEyEqFcrn6db2WwpTHdNEuHbcUvXelZTjTXv9dRPn8XHUKRteiEZqsiIO_4GwG2ig5vE3dWEJnzD5qkv4ODKBTUfh4etBaTWeFxDSVJFlOBWUA9gE-PiFRYaWLDwI5DuaXbxTeUupmgbCmIk7q8h19sT-Z3hk11I-HrHtd_M8--loH2aA4kyHEQfNtIn4SJN6bC9-Qde211QOw"
+                src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&q=80&w=1000"
                 referrerPolicy="no-referrer"
               />
             </motion.div>
@@ -109,51 +162,6 @@ export const Home = () => {
                 <p className="text-sm text-secondary font-light">Utilizing molecular innovation to elevate traditional recipes into contemporary masterpieces.</p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Seasonal Highlights */}
-      <section className="py-32 bg-surface-container-low">
-        <div className="max-w-7xl mx-auto px-8">
-          <div className="text-center mb-20">
-            <span className="text-primary font-label font-bold tracking-[0.25em] uppercase text-sm mb-4 block">Curated Selection</span>
-            <h2 className="font-headline text-6xl text-on-surface italic text-balance">Seasonal Highlights</h2>
-            <div className="w-24 h-1 bg-primary mx-auto mt-6"></div>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {highlights.map((item) => (
-              <motion.div 
-                key={item.id}
-                whileHover={{ y: -10 }}
-                className="group bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/10"
-              >
-                <div className="aspect-square rounded-xl overflow-hidden mb-6">
-                  <img 
-                    alt={item.name} 
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" 
-                    src={item.image}
-                    referrerPolicy="no-referrer"
-                  />
-                </div>
-                <div className="flex justify-between items-baseline mb-2">
-                  <h3 className="font-headline text-xl text-on-surface">{item.name}</h3>
-                  <span className="text-primary font-label font-bold text-lg">{item.price}</span>
-                </div>
-                <p className="text-secondary font-light text-sm leading-relaxed">{item.description}</p>
-              </motion.div>
-            ))}
-          </div>
-          
-          <div className="mt-20 text-center">
-            <Link 
-              to="/menu"
-              className="inline-flex items-center gap-3 text-primary font-label font-extrabold uppercase tracking-widest text-sm hover:gap-5 transition-all"
-            >
-              Explore the Full Tasting Experience
-              <ArrowRight className="w-4 h-4" />
-            </Link>
           </div>
         </div>
       </section>

@@ -8,6 +8,7 @@ import { Reservations } from './pages/Reservations';
 import { Contact } from './pages/Contact';
 import { Blog } from './pages/Blog';
 import { BlogPost } from './pages/BlogPost';
+import { LiveChat } from './components/LiveChat';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -36,6 +37,7 @@ export default function App() {
           </Routes>
         </div>
         <Footer />
+        <LiveChat />
       </div>
     </Router>
   );

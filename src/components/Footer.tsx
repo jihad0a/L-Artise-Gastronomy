@@ -1,5 +1,5 @@
 import React from 'react';
-import { Instagram, Twitter, Facebook, MessageCircle } from 'lucide-react';
+import { Instagram, Twitter, Facebook, MessageSquare } from 'lucide-react';
 
 export const Footer = () => {
   return (
@@ -38,7 +38,7 @@ export const Footer = () => {
             <a href="#" className="text-emerald-100/60 hover:text-amber-400 transition-colors"><Instagram className="w-5 h-5" /></a>
             <a href="#" className="text-emerald-100/60 hover:text-amber-400 transition-colors"><Twitter className="w-5 h-5" /></a>
             <a href="#" className="text-emerald-100/60 hover:text-amber-400 transition-colors"><Facebook className="w-5 h-5" /></a>
-            <a href="#" className="text-emerald-100/60 hover:text-amber-400 transition-colors"><MessageCircle className="w-5 h-5" /></a>
+            <a href="#" className="text-emerald-100/60 hover:text-amber-400 transition-colors"><MessageSquare className="w-5 h-5" /></a>
           </div>
         </div>
       </div>
